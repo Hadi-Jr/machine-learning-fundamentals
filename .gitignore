@@ -1,0 +1,27 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# JupyterLab configuration and workspace
+.jupyter/
+*.jupyterlab-workspace
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
